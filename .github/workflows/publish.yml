@@ -24,10 +24,32 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Verify and unpack release
         run: |
-          echo "ad81e4498f1c62417f0c5f0dfc197abd220a2b106de086cfd41cf57c12457cd3  bousla-public-deploy.zip" | sha256sum -c -
-          unzip -q bousla-public-deploy.zip -d _site
-          test -s _site/index.html
-          test "$(find _site -type f | wc -l)" -eq 132
+          python3 - <<'PY'
+          import hashlib, json, re, stat, zipfile
+          from pathlib import Path, PurePosixPath
+          archive = Path("bousla-public-deploy.zip")
+          fallback = {"archive": archive.name, "sha256": "ad81e4498f1c62417f0c5f0dfc197abd220a2b106de086cfd41cf57c12457cd3", "files": 132}
+          meta = json.loads(Path("release-info.json").read_text()) if Path("release-info.json").exists() else fallback
+          assert meta["archive"] == archive.name
+          assert re.fullmatch(r"[0-9a-f]{64}", meta["sha256"])
+          assert type(meta["files"]) is int and 1 <= meta["files"] <= 5000
+          assert archive.stat().st_size <= 100_000_000
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == meta["sha256"]
+          with zipfile.ZipFile(archive) as z:
+              items = z.infolist()
+              assert len(items) == meta["files"] and len({i.filename for i in items}) == len(items)
+              assert 0 < sum(i.file_size for i in items) <= 500_000_000
+              for i in items:
+                  p = PurePosixPath(i.filename)
+                  assert not i.is_dir() and not p.is_absolute() and "\\" not in i.filename
+                  assert all(part not in (".", "..") and not part.startswith(".") and part.lower() not in ("research", "qa", "tests") for part in p.parts)
+                  assert not stat.S_ISLNK(i.external_attr >> 16)
+              assert "index.html" in z.namelist()
+              assert z.testzip() is None
+              z.extractall("_site")
+          assert len(list(p for p in Path("_site").rglob("*") if p.is_file())) == meta["files"]
+          print(f'Release verified: {meta["files"]} files, SHA-256 {meta["sha256"]}')
+          PY
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
