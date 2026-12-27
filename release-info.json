@@ -1,6 +1,1 @@
-{
-  "release": "10",
-  "archive": "bousla-public-deploy.zip",
-  "sha256": "dfb26c75f3293726a49a7b141e9326f0856a7b0c9c26fb7bcd222a616e6254ed",
-  "files": 178
-}
+{"release": "11", "archive": "bousla-public-deploy.zip", "sha256": "46ca83a0545f0ef72f3671d4109fa40a1148e3d9ef8ffa7634d26ca6130d0f18", "files": 187}
