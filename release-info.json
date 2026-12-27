@@ -1,6 +1,6 @@
 {
-  "release": "9.1",
+  "release": "10",
   "archive": "bousla-public-deploy.zip",
-  "sha256": "86081e528f10e2c6fb90ae2301be70b648c298ec9277f838eedf7ed3af1ee013",
-  "files": 172
+  "sha256": "dfb26c75f3293726a49a7b141e9326f0856a7b0c9c26fb7bcd222a616e6254ed",
+  "files": 178
 }
