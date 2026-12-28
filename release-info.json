@@ -1,6 +1,6 @@
 {
-  "release": "13.1.4 + 14.0-preview18 + 14.0-motion1 + games-preview1 + games-full-preview2 + games-performance-display-v3 + compass-science-exploration-1.2 + unified-games-1",
+  "release": "13.1.4 + 14.0-preview19 + 14.0-motion1 + games-preview1 + games-full-preview2 + games-performance-display-v3 + compass-science-exploration-1.3 + unified-games-1",
   "archive": "bousla-public-deploy.zip",
-  "sha256": "9f2a4e2e04c7a3065ac7c3da1beb8766a10e9ada0d6fafc5bf1a7cc7a49de08c",
-  "files": 1764
+  "sha256": "10117fdbf97c912256489cafaa6ab0911e866fa706f5ea106112a8e36da45020",
+  "files": 1773
 }
