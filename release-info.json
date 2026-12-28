@@ -1,6 +1,6 @@
 {
-  "release": "13.1.4 + 14.0-preview27 all 96 deep + clean guide header, search, reader links and Noor hero clearance + profile-experiences-1.2 route and clearance fixes + encrypted-unified-1 + unified-games-4 + home-motion-2",
+  "release": "13.1.4 + 14.0-preview27 production (isolated QA expansion preview28)",
   "archive": "bousla-public-deploy.zip",
-  "sha256": "318d962ce920b9a8e15169bea4ce7b59f3b54145fb6a50e59e3cce194e53112a",
-  "files": 1897
+  "sha256": "4f75471014a5f519d8171a01caaf486c23a7dc1cf1aad5ce8e1e381a3a8f6b39",
+  "files": 2214
 }
