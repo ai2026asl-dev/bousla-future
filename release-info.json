@@ -1,6 +1,6 @@
 {
-  "release": "13.1.4 + 14.0-preview21 reader1 + 14.0-motion1 + compass-science-exploration-1.3.1 + unified-games-2 + phase2-exploratory1",
+  "release": "13.1.4 + 14.0-preview21 reader1 + 14.0-motion1 + compass-science-exploration-1.3.2 + unified-games-3 + phase3-ux1",
   "archive": "bousla-public-deploy.zip",
-  "sha256": "8aece712c6185aaef5a60635055c20a6dc5f3c1ffea5820553a3a6f1d194daec",
+  "sha256": "7571879aa9fdf71733528955739553568f3e11af57fef0b3f2d176dea9d2517b",
   "files": 1817
 }
