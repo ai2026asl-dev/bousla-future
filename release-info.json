@@ -2,5 +2,6 @@
   "release": "13.1.4 + 14.0-preview27 production (isolated QA expansion preview28)",
   "archive": "bousla-public-deploy.zip",
   "sha256": "4f75471014a5f519d8171a01caaf486c23a7dc1cf1aad5ce8e1e381a3a8f6b39",
-  "files": 2214
+  "files": 2214,
+  "qa_attempt": "fresh-deployment-after-artifact-race"
 }
