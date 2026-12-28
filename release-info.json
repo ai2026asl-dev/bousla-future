@@ -1,6 +1,6 @@
 {
-  "release": "13.1.4 + 14.0-preview23 arts + profile-experiences-1.1 + encrypted-unified-1 + unified-games-4 + home-motion-2",
+  "release": "13.1.4 + 14.0-preview24 all 96 + profile-experiences-1.1 + encrypted-unified-1 + unified-games-4 + home-motion-2",
   "archive": "bousla-public-deploy.zip",
-  "sha256": "0ebf8b042a62c1fb4eaed005678859f28f973d47beb4e9479577157c6bad5475",
-  "files": 1864
+  "sha256": "22fd24047973f3c64e56679f279f23323437d707e1e6ee5934b83a7c3e241239",
+  "files": 1888
 }
