@@ -1,6 +1,6 @@
 {
-  "release": "13.1.4 + 14.0-preview30 academic guide and parallel professional pathways + profile-experiences-1.2 + encrypted-unified-1 + unified-games-4 + home-motion-2",
+  "release": "13.1.5 QA closure + 14.0-preview30 unchanged academic catalog + unified-games",
   "archive": "bousla-public-deploy.zip",
-  "sha256": "e949a46d57a6c3a677374dfa413021832f38b4286cfdfc6ef5db82a9fd490a37",
+  "sha256": "2991ccdc8d06439c6c9b445be85afb39f543882a641c85d3d4d30fb1ef3935d9",
   "files": 1956
 }
