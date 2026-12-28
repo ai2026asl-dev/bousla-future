@@ -1,6 +1,6 @@
 {
-  "release": "13.1.4 + 14.0-preview11 + 14.0-motion1 + games-preview1",
+  "release": "13.1.4 + 14.0-preview12 + 14.0-motion1 + games-preview1 + games-full-preview2",
   "archive": "bousla-public-deploy.zip",
-  "sha256": "dcf1c86ec49923d431ea18a780a55502ab48b9a882b44524800898613a566017",
-  "files": 1274
+  "sha256": "1e83037b2f49a6cf7b790cdfbc8b4bd1b4c75fd077cc95ec870b2ba318fd8c8f",
+  "files": 1667
 }
