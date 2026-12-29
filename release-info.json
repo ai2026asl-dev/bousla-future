@@ -1,6 +1,6 @@
 {
-  "release": "13.1.5 + learning 1.1.0: verified recognition, source facts, Quran first, guided choices",
+  "release": "13.1.5 + learning 1.2.0: certification and Quran enrichment, mobile field closure",
   "archive": "bousla-public-deploy.zip",
-  "sha256": "88df052a1dd582aa26715b95653c5007a2d09ebee2a0e4d1a297fd6e4aa9d79c",
+  "sha256": "19a311b576248d95f3e79364ac5ecec69fe4efdb42c6ed7cb3424fd9b0e7f163",
   "files": 1972
 }
